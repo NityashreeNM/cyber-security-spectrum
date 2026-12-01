@@ -233,11 +233,13 @@ Follow these rules:
 
 ## Core Tools
 
-This section may introduce the following tools:
+This section may introduce the following:
 
 - Ping and traceroute
 - Other platform-specific route-tracing tools like :
- - Wireshark; Nmap; SSH
+- Wireshark
+- Nmap
+- SSH
 - Netcat
 - Route and network diagnostic utilities
 - A virtualized network or network simulator
