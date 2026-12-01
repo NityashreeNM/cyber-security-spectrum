@@ -235,8 +235,9 @@ Follow these rules:
 
 This section may introduce the following tools:
 
-- `ping`;`traceroute`; `tracert`;`ip';`ipconfig`;`ifconfig`; `nslookup`; `dig`;`tcpdump`;
-- other tools like Wireshark; Nmap; SSH
+- Ping and traceroute
+- Other platform-specific route-tracing tools like :
+ - Wireshark; Nmap; SSH
 - Netcat
 - Route and network diagnostic utilities
 - A virtualized network or network simulator
