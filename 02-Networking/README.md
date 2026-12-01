@@ -185,8 +185,8 @@ Each micro-topic should include:
 - Key takeaways
 - References and further reading
 - Document metadata
-
-Quizzes and practical labs should be added after the concept articles are complete.
+- Quiz
+- Labs
 
 ## Practical Learning Approach
 
