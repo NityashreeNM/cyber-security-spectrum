@@ -1,24 +1,21 @@
-Paste this:
-
-```markdown
 # 2.1 — Networking Fundamentals
 
 ## Overview
 
-This section introduces the basic concepts needed to understand how computer networks operate. It covers network types, topologies, devices, addressing, protocols, frames, and connectivity.
+This section establishes the core networking concepts required to understand communication, addressing, routing, network devices, protocols, and basic troubleshooting.
 
 ## Learning Objectives
 
-After completing this section, learners should be able to:
+After completing this section, you should be able to:
 
-- Explain what a computer network is
-- Compare network types and topologies
-- Identify common network devices
+- Explain the purpose of a computer network
+- Identify common network types and topologies
+- Recognize essential network hardware
 - Distinguish MAC addresses from IP addresses
-- Explain ports and protocols
-- Understand network interfaces and frames
-- Perform basic network connectivity checks
-- Recognize basic networking security considerations
+- Understand common ports and protocols
+- Describe frames and network interfaces
+- Perform basic connectivity tests
+- Recognize foundational networking security considerations
 
 ## Topics
 
@@ -32,7 +29,15 @@ After completing this section, learners should be able to:
 
 ## Recommended Learning Order
 
-Study the topics in the numbered order shown above. Start with network purpose and components, then progress through addressing and protocols, and finish with connectivity and troubleshooting.
+Follow the topics in numerical order:
+
+1. Begin with networking concepts and components.
+2. Learn network types and physical or logical topology.
+3. Understand devices and their responsibilities.
+4. Study addressing and packet-delivery concepts.
+5. Learn ports and protocols.
+6. Examine interfaces and frames.
+7. Practice basic connectivity and troubleshooting.
 
 ## Prerequisites
 
@@ -43,7 +48,7 @@ Study the topics in the numbered order shown above. Start with network purpose a
 
 ## Lab Safety
 
-Use virtual machines, simulators, or dedicated test networks for practical exercises. Obtain authorization before examining or testing devices outside a personal or assigned laboratory environment.
+Use virtual machines, simulators, or authorized test networks for practical exercises. Obtain explicit permission before examining or testing systems that you do not own or administer.
 
 ## Navigation
 
@@ -57,5 +62,4 @@ Use virtual machines, simulators, or dedicated test networks for practical exerc
 - **Section:** 2.1 — Networking Fundamentals
 - **Document type:** Section overview
 - **Completion status:** Initial draft
-- **Cyber Security Spectrum by Nityashree**
-```
+- **Maintained by:** Cyber Security Spectrum by Nityashree
